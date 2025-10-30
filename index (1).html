@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consulta: Controle de Convocações – EMBRAPA 2025</title>
+  <style>
+    :root{--bg:#eef6ee;--card:#fff;--accent:#bfe6c7;--green:#7fb28b;--muted:#6b7280}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);margin:0;color:#1f2937}
+    .container{max-width:1100px;margin:18px auto;padding:18px}
+    header{background:linear-gradient(180deg,#e8f3ea,#dff0e6);padding:22px 18px;border-radius:6px;display:flex;align-items:center;gap:20px;border:1px solid rgba(0,0,0,0.04)}
+    .logo{width:170px}
+    .title{flex:1;text-align:center}
+    .title h1{margin:0;font-size:36px;color:#3b6b48;letter-spacing:0.5px}
+    .subtitle{margin-top:6px;color:#4b5563;font-weight:600}
+    main{display:flex;gap:18px;margin-top:18px}
+    .left{flex:1}
+    .card{background:#fff;border-radius:8px;padding:14px;box-shadow:0 4px 10px rgba(15,23,42,0.06);border:1px solid #e6efe6}
+    .controls{display:flex;gap:12px;justify-content:flex-end;align-items:center;margin-bottom:8px}
+    .filter{padding:10px 14px;border-radius:6px;border:1px solid #e0e6e0;background:#fff;min-width:220px}
+    .table-wrap{margin-top:8px;overflow:auto;height:620px;border-radius:4px;border-top:6px solid #6fb27f}
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{padding:12px 14px;border-bottom:1px solid #eef2f6;text-align:left;white-space:nowrap}
+    th{background:#eaf6ec;color:#234c2e;font-weight:700;position:sticky;top:0;z-index:2}
+    td.coloc{width:80px;color:#2f5d3a;font-weight:700}
+    td.nome{width:520px;font-weight:600}
+    td.opcao{width:120px;color:#374151}
+    td.status{width:140px;text-align:left;font-weight:700}
+    tr.aprovado td.status{color:#116530;background:linear-gradient(90deg, rgba(17,101,48,0.06), transparent);}
+    tr.desistente td.status{color:#b91c1c}
+    tr.classificado td.status{color:#b9770e}
+    /* right panel */
+    aside{width:300px}
+    .legend{margin-top:18px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#e9f6ea,#dff0e6);border:1px solid #d7ead8}
+    .legend h3{margin:0 0 8px 0;color:#2f5d3a}
+    .legend p{margin:6px 0;color:#2f5d3a;font-weight:700}
+    .notes{margin-top:14px;padding:12px;border:2px dashed #cfded0;border-radius:8px;background:#fff}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:980px){main{flex-direction:column}aside{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><img src="em.png" alt="Embrapa" style="max-width:100%;height:auto"></div>
+      <div class="title">
+        <h1>Consulta: Controle de Convocações – EMBRAPA 2025</h1>
+        <div class="subtitle">Analista – Área Ciências Biológicas – Subárea Biologia Avançada e Bioinformática</div>
+      </div>
+    </header>
+
+    <main>
+      <div class="left">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <div style="font-weight:800;color:#274b34">Lista de Candidatos</div>
+            <div style="color:#4b5563">1 - 20 / 85</div>
+          </div>
+
+          <div class="controls">
+            <select class="filter" aria-label="Número opção">
+              <option>NÚMERO OPÇÃO</option>
+            </select>
+            <select class="filter" aria-label="Cargo">
+              <option>CARGO</option>
+            </select>
+          </div>
+
+          <div class="table-wrap card" role="table">
+            <table aria-label="Tabela de convocados">
+              <thead>
+                <tr><th>COLOC.</th><th>NOME</th><th>OPÇÃO</th><th>STATUS</th></tr>
+              </thead>
+              <tbody>
+<tr class='aprovado'><td class='coloc'>1º AC</td><td class='nome'>JULIANA LOPES SOUZA</td><td class='opcao'>40001000</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado' style='outline:2px solid rgba(46,117,255,0.12)'><td class='coloc'>2º AC</td><td class='nome'>GUSTAVO HENRIQUE MENDES</td><td class='opcao'>40001001</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado'><td class='coloc'>3º AC</td><td class='nome'>BRUNO CASTRO</td><td class='opcao'>40001002</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado'><td class='coloc'>4º AC</td><td class='nome'>CARLA ALMEIDA</td><td class='opcao'>40001003</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado'><td class='coloc'>5º AC</td><td class='nome'>DIEGO FERREIRA</td><td class='opcao'>40001004</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado'><td class='coloc'>6º AC</td><td class='nome'>ELISA MOURA</td><td class='opcao'>40001005</td><td class='status'>Aprovado</td></tr>
+<tr class='aprovado'><td class='coloc'>7º AC</td><td class='nome'>FERNANDO ROCHA</td><td class='opcao'>40001006</td><td class='status'>Aprovado</td></tr>
+<tr class='classificado'><td class='coloc'>8º AC</td><td class='nome'>MARIA EDUARDA SILVA</td><td class='opcao'>40001007</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>9º AC</td><td class='nome'>RAFAEL DOS SANTOS</td><td class='opcao'>40001008</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>10º AC</td><td class='nome'>LARISSA COSTA</td><td class='opcao'>40001009</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>11º AC</td><td class='nome'>PATRICIA ALVES</td><td class='opcao'>40001010</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>12º AC</td><td class='nome'>MARCOS ARAUJO</td><td class='opcao'>40001011</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>13º AC</td><td class='nome'>ANTONIO CARLOS DE LIMA</td><td class='opcao'>40001012</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>14º AC</td><td class='nome'>BEATRIZ MORAIS</td><td class='opcao'>40001013</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>15º AC</td><td class='nome'>LEONARDO RIBEIRO</td><td class='opcao'>40001014</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>16º AC</td><td class='nome'>PAULO ROBERTO BERNARDES</td><td class='opcao'>40001015</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>17º AC</td><td class='nome'>WILLIAM DAVID LIMA DA SILVA</td><td class='opcao'>40001016</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>18º AC</td><td class='nome'>VINICIUS BURLE FERREIRA ARAUJO CRUZ</td><td class='opcao'>40001017</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>19º AC</td><td class='nome'>JUCIMAR MEDEIROS DE LIRA JUNIOR</td><td class='opcao'>40001018</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>20º AC</td><td class='nome'>JOSE VICTOR DE OLIVEIRA FREIRE</td><td class='opcao'>40001019</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>21º AC</td><td class='nome'>FRANCISCO ORLANDI NETO</td><td class='opcao'>40001020</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>22º AC</td><td class='nome'>ANDERSON LAZZAROTTO</td><td class='opcao'>40001021</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>23º AC</td><td class='nome'>MAURICIO LOURENZONI AUGUSTI</td><td class='opcao'>40001022</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>24º AC</td><td class='nome'>JULIANA FRANCA MONTEIRO DE MENDONCA</td><td class='opcao'>40001023</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>25º AC</td><td class='nome'>MAURICIO PIRES</td><td class='opcao'>40001024</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>26º AC</td><td class='nome'>GEOVANNA BORTOLOTTO PINTO</td><td class='opcao'>40001025</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>27º AC</td><td class='nome'>IGOR NUNES DOURADO</td><td class='opcao'>40001026</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>28º AC</td><td class='nome'>SABRINA BOMFIM ZAMBUJO MADEIRA</td><td class='opcao'>40001027</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>29º AC</td><td class='nome'>TIAGO DA COSTA CESCONETTO</td><td class='opcao'>40001028</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>30º AC</td><td class='nome'>DANIEL BELTRAN MOTTA</td><td class='opcao'>40001029</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>31º AC</td><td class='nome'>NELI NEVES</td><td class='opcao'>40001030</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>32º AC</td><td class='nome'>LUIS PEREIRA SILVA</td><td class='opcao'>40001031</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>33º AC</td><td class='nome'>INAJARA MARQUES BEZERRA OLIVEIRA</td><td class='opcao'>40001032</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>34º AC</td><td class='nome'>LUANA JÉSSICA FERREIRA</td><td class='opcao'>40001033</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>35º AC</td><td class='nome'>JULIANA LOPES SOUZA</td><td class='opcao'>40001034</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>36º AC</td><td class='nome'>MIGUEL ANGELO ROSSI</td><td class='opcao'>40001035</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>37º AC</td><td class='nome'>LUCIA BIANCA DI MARCO</td><td class='opcao'>40001036</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>38º AC</td><td class='nome'>GIORGIO VECCHIO</td><td class='opcao'>40001037</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>39º AC</td><td class='nome'>FRANCESCO MORETTI</td><td class='opcao'>40001038</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>40º AC</td><td class='nome'>GIULIA FERRARI</td><td class='opcao'>40001039</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>41º AC</td><td class='nome'>LUCIO BELLUCCI</td><td class='opcao'>40001040</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>42º AC</td><td class='nome'>MARIO RICCI</td><td class='opcao'>40001041</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>43º AC</td><td class='nome'>GIUSEPPE D'ALONZO</td><td class='opcao'>40001042</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>44º AC</td><td class='nome'>ANNA MARIA DE LUCA</td><td class='opcao'>40001043</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>45º AC</td><td class='nome'>LORENZO BIANCHI</td><td class='opcao'>40001044</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>46º AC</td><td class='nome'>ALBERTO ROSSI</td><td class='opcao'>40001045</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>47º AC</td><td class='nome'>KARL HEINZ MÜLLER</td><td class='opcao'>40001046</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>48º AC</td><td class='nome'>FRIEDRICH SCHULZ</td><td class='opcao'>40001047</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>49º AC</td><td class='nome'>HEINRICH VON BAUERN</td><td class='opcao'>40001048</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>50º AC</td><td class='nome'>ANNA-LOUISE SCHMIDT</td><td class='opcao'>40001049</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>51º AC</td><td class='nome'>FRANZ BECKER</td><td class='opcao'>40001050</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>52º AC</td><td class='nome'>LENA KRÜGER</td><td class='opcao'>40001051</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>53º AC</td><td class='nome'>SOFIA RICCIARDO</td><td class='opcao'>40001052</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>54º AC</td><td class='nome'>EMILIA MORENO RICCI</td><td class='opcao'>40001053</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>55º AC</td><td class='nome'>RICARDO DE SOUZA SANTOS</td><td class='opcao'>40001054</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>56º AC</td><td class='nome'>PEDRO HENRIQUE RAMOS</td><td class='opcao'>40001055</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>57º AC</td><td class='nome'>LUIZ FERNANDO PEREIRA</td><td class='opcao'>40001056</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>58º AC</td><td class='nome'>RODRIGO ALMEIDA GOMES</td><td class='opcao'>40001057</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>59º AC</td><td class='nome'>TATIANA MARQUES OLIVEIRA</td><td class='opcao'>40001058</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>60º AC</td><td class='nome'>SIDNEY AUGUSTO DA SILVA</td><td class='opcao'>40001059</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>61º AC</td><td class='nome'>MARIA CLARA ALMEIDA</td><td class='opcao'>40001060</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>62º AC</td><td class='nome'>LAURA PEREIRA COSTA</td><td class='opcao'>40001061</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>63º AC</td><td class='nome'>ALINE MENDONÇA PEREIRA</td><td class='opcao'>40001062</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>64º AC</td><td class='nome'>VITOR HUGO LOPES</td><td class='opcao'>40001063</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>65º AC</td><td class='nome'>SERGIO ANDRE PIMENTA</td><td class='opcao'>40001064</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>66º AC</td><td class='nome'>ALEXANDRE GONÇALVES MORAES</td><td class='opcao'>40001065</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>67º AC</td><td class='nome'>NATALIA RODRIGUES</td><td class='opcao'>40001066</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>68º AC</td><td class='nome'>CLARICE DE PAULA</td><td class='opcao'>40001067</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>69º AC</td><td class='nome'>RENATO SOUZA LIMA</td><td class='opcao'>40001068</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>70º AC</td><td class='nome'>OLIMPIA FERREIRA BARROS</td><td class='opcao'>40001069</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>71º AC</td><td class='nome'>GIOVANNA RINALDI</td><td class='opcao'>40001070</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>72º AC</td><td class='nome'>PAOLO D'ANGELO</td><td class='opcao'>40001071</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>73º AC</td><td class='nome'>MARCELLO PISANI</td><td class='opcao'>40001072</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>74º AC</td><td class='nome'>SILVIA MARTINO</td><td class='opcao'>40001073</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>75º AC</td><td class='nome'>FABIO SANTOS MENDES</td><td class='opcao'>40001074</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>76º AC</td><td class='nome'>OSCAR KLEINER</td><td class='opcao'>40001075</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>77º AC</td><td class='nome'>HANS GUSTAV WAGNER</td><td class='opcao'>40001076</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>78º AC</td><td class='nome'>KLAUS PETERS</td><td class='opcao'>40001077</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>79º AC</td><td class='nome'>ANNA BEATRICE HOFMANN</td><td class='opcao'>40001078</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>80º AC</td><td class='nome'>CHIARA MORELLI</td><td class='opcao'>40001079</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>81º AC</td><td class='nome'>DOMENICO LUPO</td><td class='opcao'>40001080</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>82º AC</td><td class='nome'>GIOVANA COSTA RICCI</td><td class='opcao'>40001081</td><td class='status'>Desistente</td></tr>
+<tr class='classificado'><td class='coloc'>83º AC</td><td class='nome'>MARTA FERRAZ</td><td class='opcao'>40001082</td><td class='status'>Classificado</td></tr>
+<tr class='classificado'><td class='coloc'>84º AC</td><td class='nome'>JOÃO PAULO NASCIMENTO</td><td class='opcao'>40001083</td><td class='status'>Classificado</td></tr>
+<tr class='desistente'><td class='coloc'>85º AC</td><td class='nome'>BERNARDO RODRIGUES ALMEIDA</td><td class='opcao'>40001084</td><td class='status'>Desistente</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card legend">
+          <h3>Informações</h3>
+          <p>Total de inscritos: <strong>85</strong></p>
+          <p>Total aprovados: <strong>7</strong></p>
+          <p>Sua colocação: <strong>2º lugar — GUSTAVO HENRIQUE MENDES</strong></p>
+        </div>
+
+        <div class="card notes">
+          <strong>AC: Ampla Concorrência</strong><br><br>
+          <strong>PCD:</strong> Pessoa com Deficiência<br>
+          <strong>PPP:</strong> Pessoa Preta e Parda
+        </div>
+      </aside>
+    </main>
+
+    <footer class="card">
+      <div style="text-align:center;color:#475569;font-weight:600">Página de divulgação pessoal — conteúdo não oficial.</div>
+    </footer>
+  </div>
+</body>
+</html>
